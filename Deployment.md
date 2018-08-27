@@ -57,7 +57,9 @@ After you have those, make sure the docker service is running:
 
 Now, make sure docker works:  
 `sudo docker version`  
-You should see version information.  If you get an error, you may need to check the docker service logs or review docker's docs.  Once you have that working, also run:  
+You should see version information.  If you get an error, you may need to check the docker service logs or review docker's docs.  
+
+Once you have that working, also run:  
 `sudo docker-compose version`  
 and you should again see version information.
 
