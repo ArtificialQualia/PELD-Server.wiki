@@ -40,7 +40,7 @@ If that worked, move on to the next section.  If you get an error like `don’t 
 `sudo pip install --upgrade requests`  
 `sudo pip install --upgrade cryptography`  
 `sudo pip install certbot`  
-then try running the command above again, replacing `/path/to/certbot-auto` with just `certbot`.
+then try running the command above again.
 
 If that still doesn't work, refer to certbot's documentation (you can always run it using docker!)
 
