@@ -33,8 +33,8 @@ Most package manager repositories contain a version of certbot that you can use,
 Feel free to move it to somewhere on your path (like /usr/bin/) if you want easier access to it.
 
 To get your first cert, run something like this (note: by running this you agree to certbot's TOS)  
-`sudo /path/to/certbot-auto certonly --agree-tos --text --email YOUR_EMAIL@HERE.com --server https://acme-v02.api.letsencrypt.org/directory -d YOUR_DOMAIN.com --standalone --standalone-supported-challenges http-01 --debug`  
-Be sure to replace `/path/to/certbot-auto` with the location of certbot-auto, `YOUR_EMAIL@HERE.com` with your email (you will get notified if cert renewals fail, or your cert is about to expire), and `YOUR_DOMAIN.com` with your domain name you registered above.
+`sudo certbot certonly --agree-tos --text --email YOUR_EMAIL@HERE.com --server https://acme-v02.api.letsencrypt.org/directory -d YOUR_DOMAIN.com --standalone --standalone-supported-challenges http-01 --debug`  
+Be sure to replace `YOUR_EMAIL@HERE.com` with your email (you will get notified if cert renewals fail or your cert is about to expire), `YOUR_DOMAIN.com` with your domain name you registered above, and `certbot` with `/path/to/certbot-auto` if you downloaded that.
 
 If that worked, move on to the next section.  If you get an error like `don’t know how to bootstrap Certbot on your OS`, make sure you have the `augeas` and a python 2.7 package with pip on your system, and try running  
 `sudo pip install --upgrade requests`  
