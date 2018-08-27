@@ -75,7 +75,7 @@ Note that these files will get overwritten if you `git pull` to get the latest c
 You need to change the following values:  
 `SECRET_KEY` - This can be any random string that you want, it is used to encrypt secrets for the server.  Just make sure it is unique and don't share it.  
 `HOST` - This needs to be your domain, like peld-fleet.com  
-`ESI_SECRET_KEY` - This needs to be the Secret Key provided by CCP that you got when you created your ESI app
+`ESI_SECRET_KEY` - This needs to be the Secret Key provided by CCP that you got when you created your ESI app  
 `ESI_CLIENT_ID` - This needs to be the Client ID provided by CCP that you got when you created your ESI app
 
 You should leave the rest as-is.
