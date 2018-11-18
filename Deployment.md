@@ -123,7 +123,7 @@ You will need to familiarize yourself with docker-compose commands to effectivel
 ## Automating cert renewals
 
 If you are using certbot, you will want to automate the renewals of your cert since they expire every 90 days.  To do so, add something like this to your root's crontab (run `sudo crontab -e`):  
-`0 11 * * * certbot renew --text --quiet --server https://acme-v02.api.letsencrypt.org/directory --http-01-port 6000 --standalone --standalone-supported-challenges http-01 --debug && docker kill --signal=HUP peld-server_nginx_1`  
+`0 11 * * * certbot renew --text --server https://acme-v02.api.letsencrypt.org/directory --standalone --debug --pre-hook "docker stop peld-server_nginx_1" --post-hook "docker start peld-server_nginx_1"`  
 Replacing `certbot` with `/path/to/certbot-auto` if you are using certbot-auto.  
 You'll also want to replace the cron schedule with something that makes sense for you.  Shown above is when EVE downtime is in UTC.  
 You should probably just convert that to when downtime is in your local timezone, but you could really do it anytime.  There is a very slight hiccup in the websocket connections when you do it, but they reconnect in <1s.
